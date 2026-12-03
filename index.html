@@ -580,7 +580,13 @@
             >
                 Buy Tickets <span class="arrow">&rarr;</span>
             </a>
-            <div style="font-size: 0.85rem; color: #b89fd6; margin-top: 0.5rem;">$17.85</div>
+            <div id="ticket-price" style="font-size: 0.85rem; color: #b89fd6; margin-top: 0.5rem;">$14.64 early bird &middot; goes up to $17.85 Monday</div>
+            <script>
+                // Early bird ends Sun Dec 6, 11:59PM PT
+                if (Date.now() >= Date.parse('2026-12-07T00:00:00-08:00')) {
+                    document.getElementById('ticket-price').textContent = '$17.85';
+                }
+            </script>
         </section>
 
         <!-- SHOW FLYER -->
